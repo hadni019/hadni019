@@ -12,6 +12,12 @@ I use molecular docking and molecular dynamics to examine protein–ligand inter
 
 This analysis revisits 28 quinazolinones from our EGFR study. It keeps the same seven test compounds and changes which analogues the model can learn from. The repository includes the structures, predictions for each ligand and code to reproduce the comparison.
 
+## How does adenylate kinase open?
+
+[Protein dynamics · Python, MDAnalysis and NumPy](https://github.com/hadni019/Molecular-Dynamics-Analysis)
+
+This analysis uses a public trajectory to distinguish motion of the LID domain from changes in its internal structure. The final Cα RMSD is 14.62 Å after aligning the protein core and 0.60 Å after aligning LID itself. An animation and a short notebook show why both measurements are useful.
+
 ## Selected research
 
 - [Computational screening of inhibitors for resistant EGFR variants](https://doi.org/10.1016/j.amolm.2026.100123) · Aspects of Molecular Medicine
